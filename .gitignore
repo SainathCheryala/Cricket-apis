@@ -1,0 +1,79 @@
+# Compare code folder (reference only, not to be pushed)
+compare-code/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Output files
+outputs/
+temp/
+recordings/
+static/hls/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*_backup.*
+test_codec.mp4
+
+# Model files (if large)
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# Large media files (optional - uncomment if you don't want to track videos)
+# *.mp4
+# *.avi
+# *.mov
+# *.mkv
+
